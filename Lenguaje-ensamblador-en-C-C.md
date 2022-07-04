@@ -3,6 +3,8 @@ Contenidos
 1.Linking
 2.Sustittuir funciones
 3.Utilidad en el trabajo actual
+***
+
 
 En las diferentes clases que hemos tenido a lo largo del semestre en el curso de lenguaje ensamblador, hemos tenido que aprender a utilizar lenguaje ensamblador en conjunto con C++. Saber como utilizarlos es fácil, lo complicado es que lenguaje ensamblador al ser un lenguaje de bajo nivel hacer funciones grandes como lo pueden ser ciclos se puede llegar a complicar. 
 
