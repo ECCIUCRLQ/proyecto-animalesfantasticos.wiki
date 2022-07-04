@@ -1,4 +1,4 @@
-### Welcome to the proyecto-animalesfantasticos wiki!}
+### Welcome to the proyecto-animalesfantasticos wiki!
 > En esta parte se va a explicar el aprendizaje adquirido a través de cada una de las etapas del proyecto.
 ## Contenidos:
 > 1. Introducción a la wiki
