@@ -2,3 +2,4 @@ En la presente parte del proyecto, (mejor llamada como wiki) se procederá a des
 
 # Contenidos de la wiki actual:
 ## [Filtros ](https://github.com/ECCIUCRLQ/proyecto-animalesfantasticos/wiki/Filtros-en-im%C3%A1genes)
+## [Lenguaje Ensamblador en C](https://github.com/ECCIUCRLQ/proyecto-animalesfantasticos/wiki/Lenguaje-ensamblador-en-C)
